@@ -1,17 +1,14 @@
-# Instructions for including your repository in the noaa-afsc organization
+# Acoutic Seafloor Habitat Classification
 
-This is a default template for a noaa-afsc repository. It includes a `secretScan.yml` file that helps us check for secrets when new commits are made to the repositories.
+This repository contains a ML model that can be used to determine seafloor habitat type from single beam acoustic data inputs.  Specifically, the input files need to be produced by a Simrad EK60 scientific echosounder, collected at a minimum of two frequencies (38 and 120 kHz) and up to five frequencies (18,38,70,120, and 200 kHz) and be calibrated using standard calibration methods. The transducers used for this work produced equivalent beam angles as follows; 18 kHz at degrees , 38, 70, 120 and 200 kHz at 7 degrees. The output represents proportion of habitat predicted across five categories;  sand, mixed_coarse, cobble, boulder, and bedrock.	The model also estimates seafloor rugosity, which represents small scale variation in seafloor elevation. Full details are available in "Seabed classification in the Gulf of Alaska from acoustic surveys using deep learning" by K. Agarwal, C. Rooper, and K. Williams (in prep).
 
-## Collaborators
 
-If you have NMFS collaborators (i.e. have noaa.gov email) on your repository who are not members of the NMFS GitHub Enterprise Cloud account, have them complete a user request. If they are not NOAA FTEs or Affiliates, contact an administrator to help you add them to your repository or to transfer in your repository with outside collaborators. 
-
-For repositories migrated to noaa-afsc organization
-1. Update your README.md file to include the disclaimer and an open access license. See below for a description of licenses.
-2. Add a description and info on who created the content (otherwise the org managers will not know who to contact).
-3. Add tags (far right side on repo) to help users find repositories. See the other repositories for examples.
-4. Add an open LICENSE file. For government work, we are required to use an open LICENSE. If non-government FTEs were contributors and the repository does not yet have an open license on it, make sure all parties agree before applying an open source license.
-5. Add the file .github/workflows/secretScan.yml. This will check for token and keys that are accidentally committed to a repository.
+## Datasets
+For this project, 2017 and 2019 acoustic survey data collected by the Midwater Assessment and Conservation Engineering Program at the Alaska Fisheries Scienc Center, NOAA, were used to classify the seafloor acros the Gulf of Alaska. The model outputs are publicly available though the Zenodo open repository under the following DOI's
+acoustic seafloor classification model output GOA 2017 - 10.5281/zenodo.17612923
+acoustic seafloor classification model output GOA 2019 - 10.5281/zenodo.17612149
+A second data set that contains the 2019 survey outputs aggregated over 1 km grids is also available at
+Gulf of Alaska proportional seafloor habitat classification with 1 km resolution - 10.5281/zenodo.17663313
 
 # Disclaimer
 
